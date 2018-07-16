@@ -35,10 +35,10 @@ Content-Type: application/json
 
 You can use many of the status code exceptions that come with **Fabstract**
 
-`\Fabstract\Component\Http\Exception\StatusCodeException\ForbiddenException()` will be `HTTP 403`
-`\Fabstract\Component\Http\Exception\StatusCodeException\ConflictException()` will be `HTTP 409`
-`\Fabstract\Component\Http\Exception\StatusCodeException\UnauthorizedException()` will be `HTTP 401`
-`\Fabstract\Component\Http\Exception\StatusCodeException\UnprocessableEntityException()` will be `HTTP 422`
+`ForbiddenException` will be `HTTP 403`
+`ConflictException` will be `HTTP 409`
+`UnauthorizedException` will be `HTTP 401`
+`UnprocessableEntityException` will be `HTTP 422`
 
 etc.
 
