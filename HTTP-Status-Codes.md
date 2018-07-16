@@ -42,6 +42,6 @@ You can use many of the status code exceptions that come with **Fabstract**
 
 etc.
 
-# Internal Server Errors
+## Internal Server Errors
 
 When an unexpected error happens, system will give `HTTP 500`. You don't have to do _anything_.
