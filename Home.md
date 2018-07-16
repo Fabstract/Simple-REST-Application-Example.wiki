@@ -1,4 +1,4 @@
-Welcome to the Android-Universal-Image-Loader wiki!
+Welcome to the Simple-REST-Application wiki!
 
  * [[Quick Setup]]
  * [[Configuration]]
