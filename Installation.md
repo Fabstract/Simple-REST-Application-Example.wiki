@@ -11,6 +11,10 @@ git clone git@github.com:Fabstract/Simple-REST-Application.git
 
 Now test it with a simple HTTP request.
 ```bash
+curl -i 127.0.0.1/test
+```
+or if you are using a name server locally
+```bash
 curl -i yourdomain.postfix/test
 ```
 
