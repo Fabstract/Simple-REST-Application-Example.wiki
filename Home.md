@@ -1,4 +1,4 @@
 Welcome to the Simple-REST-Application wiki!
 
- * [[Installation]]
- * [[HTTP Status Codes]]
+ * [[1. Installation]]
+ * [[2. HTTP Status Codes]]
