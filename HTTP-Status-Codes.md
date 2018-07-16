@@ -36,8 +36,11 @@ Content-Type: application/json
 You can use many of the status code exceptions that come with **Fabstract**
 
 `ForbiddenException` will be `HTTP 403`
+
 `ConflictException` will be `HTTP 409`
+
 `UnauthorizedException` will be `HTTP 401`
+
 `UnprocessableEntityException` will be `HTTP 422`
 
 etc.
